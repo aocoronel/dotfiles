@@ -51,9 +51,13 @@ source "$HOME/.config/shalias" # Aliases
 
 # === Tools Integration ===
 
-eval "$(direnv hook zsh)"
-eval "$(fzf --zsh)"
-eval "$(zoxide init --cmd cd zsh)"
+if __tp_executable=$(command -v tp); then
+  cd() {
+    if __tp_path=$($__tp_executable "$@"); then
+      [[ "$__tp_path" != "" ]] && \builtin cd "$__tp_path"
+    fi
+  }
+fi
 
 # === Zsh Options ===
 

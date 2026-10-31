@@ -11,6 +11,10 @@ source "$HOME/.config/env"
 source "$HOME/.config/secrets"
 source "$HOME/.config/shalias"
 
-eval "$(direnv hook bash)"
-eval "$(fzf --bash)"
-eval "$(zoxide init bash)"
+if __tp_executable=$(command -v tp); then
+  cd() {
+    if __tp_path=$($__tp_executable "$@"); then
+      [[ "$__tp_path" != "" ]] && \builtin cd "$__tp_path"
+    fi
+  }
+fi
