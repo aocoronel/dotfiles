@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+
+username="admin"
+password=$(pass lan/camera1)
+camera_ipaddress=${1:-"192.168.0.2"}
+camera_port="554"
+
+function _notify() {
+  local title="$1"
+  local msg="$2"
+  notify-send "$title" "$msg" --expire-time=1500
+}
+
+function main() {
+  _notify "RTSP" "Opening the camera..."
+  if [ "$HD" = true ]; then
+    vif_num=1 # Full HD
+  else
+    vif_num=2 # Low Quality
+  fi
+  ffplay "rtsp://$username:$password@$camera_ipaddress:$camera_port/onvif$vif_num"
+  _notify "RTSP" "Closing the camera..."
+  exit 0
+}
+
+while getopts ":h" opt; do
+  case "$opt" in
+  h)
+    HD=true
+    ;;
+  ?)
+    text "$RED" "Error: Invalid option '-$OPTARG'" >&2
+    exit 1
+    ;;
+  esac
+done
+
+shift $((OPTIND - 1))
+
+main
