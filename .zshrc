@@ -46,7 +46,6 @@ esac
 # === Source External Files ===
 
 source "$HOME/.config/env"     # Environment variables
-source "$HOME/.config/secrets" # Env Secrets (not version controlled)
 source "$HOME/.config/shalias" # Aliases
 
 # === Tools Integration ===

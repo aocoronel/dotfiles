@@ -21,7 +21,7 @@ xset r rate 225 35 &
 # sxhkd &
 
 # Set Wallpaper
-xwallpaper --maximize "$HOME/stow/swaybg-wallpaper.jpg" &
+xwallpaper --maximize "~/.cache/wallpaper.jpg" &
 
 init_wallpaper &
 setup_bindings() {

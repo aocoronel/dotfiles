@@ -8,7 +8,6 @@ export PS1='\w \$ '
 HISTTIMEFORMAT="%F %T "
 
 source "$HOME/.config/env"
-source "$HOME/.config/secrets"
 source "$HOME/.config/shalias"
 
 if __tp_executable=$(command -v tp); then
