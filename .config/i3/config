@@ -92,6 +92,9 @@ mode "daemon" {
         bindsym Ctrl+g mode "default"
 }
 
+bindsym --release Mod3+e exec --no-startup-id "xdotool key --clearmodifiers Page_Up"
+bindsym --release Mod3+a exec --no-startup-id "xdotool key --clearmodifiers Page_Down"
+
 # reload the configuration file
 bindsym $mod+Shift+c reload
 # restart i3 inplace (preserves your layout/session, can be used to upgrade i3)
@@ -117,7 +120,7 @@ bindsym $mod+Shift+Return exec st
 bindsym $mod+g exec "flameshot gui"
 bindsym $mod+Return exec emacsclient -c
 bindsym $mod+o exec ~/opt/brave/brave
-bindsym $mod+p exec --no-startup-id dmenu_run
+bindsym $mod+p exec --no-startup-id rofi -show drun
 
 mode "pass" {
         bindsym d exec "~/opt/bin/rofipass -f"
