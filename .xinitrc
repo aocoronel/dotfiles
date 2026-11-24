@@ -25,7 +25,7 @@ xwallpaper --maximize "~/.cache/wallpaper.jpg" &
 
 init_wallpaper &
 setup_bindings() {
-  setxkbmap -layout us,br -option grp:switch,ctrl:nocaps
+  setxkbmap -layout us,br -option grp:switch,caps:hyper
 }
 
 setup_bindings &
