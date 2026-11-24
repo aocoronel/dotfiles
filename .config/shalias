@@ -55,7 +55,7 @@ termux)
   ;;
 void)
   alias pkg-autoremove="sudo xbps-remove -o" \
-    pkg-autoclean="sudo xbps-remove -o" \
+    pkg-autoclean="sudo xbps-remove -O" \
     pkg-add="sudo xbps-install -S" \
     pkg-del="sudo xbps-remove -R" \
     pkg-update="sudo xbps-install -Syy" \
