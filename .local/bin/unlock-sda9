@@ -1,4 +1,0 @@
-if [ ! -f /dev/mapper/secrets ]; then
-  doas cryptsetup luksOpen /dev/sda9 secrets
-  doas mount /dev/mapper/secrets ~/.secrets
-fi
