@@ -1,11 +1,11 @@
 [Default Applications]
 application/pdf=zathura.desktop;
 
-text/html=firefox.desktop
+text/html=ladybird.desktop;
 
-video/mkv=mpv.desktop
-video/mp4=mpv.desktop
-video/webm=mpv.desktop
+video/mkv=mpv.desktop;
+video/mp4=mpv.desktop;
+video/webm=mpv.desktop;
 
 image/avif=nsxiv.desktop;
 image/gif=nsxiv.desktop;
@@ -13,7 +13,7 @@ image/jpeg=nsxiv.desktop;
 image/png=nsxiv.desktop;
 image/webp=nsxiv.desktop;
 
-x-scheme-handler/about=brave-origin.desktop
-x-scheme-handler/http=brave-origin.desktop
-x-scheme-handler/https=brave-origin.desktop
-x-scheme-handler/unknown=brave-origin.desktop
+x-scheme-handler/about=ladybird.desktop;
+x-scheme-handler/http=ladybird.desktop;
+x-scheme-handler/https=ladybird.desktop;
+x-scheme-handler/unknown=ladybird.desktop;
