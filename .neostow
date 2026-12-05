@@ -15,4 +15,4 @@ elegantvagrant/rofi/=$HOME/.config
 .zshrc
 
 .local/applications/
-.local/bin/
+.local/bin/=$HOME/usr/
