@@ -1,22 +1,14 @@
-elegantvagrant/cmus/elegantvagrant.theme=$HOME/.config/cmus
 elegantvagrant/dunst=$HOME/.config
 elegantvagrant/emacs/elegantvagrant-theme.el=$HOME/.emacs.d/
 elegantvagrant/rofi/=$HOME/.config
-elegantvagrant/ranger/colorschemes/=$HOME/.config
 
 .config/gdb
 .config/gitconfig=$HOME/.gitconfig
 .config/gpg-agent.conf=$HOME/.gnupg/
-.config/mpv
-.config/nvim
-.config/ranger
 .config/shconfig
-.config/sqlite3
-.config/wget
 .config/zathura
 
 .bashrc
-.conkyrc
 .npmrc
 .xinitrc
 .Xresources
@@ -24,4 +16,3 @@ elegantvagrant/ranger/colorschemes/=$HOME/.config
 
 .local/applications/
 .local/bin/
-.local/emojis

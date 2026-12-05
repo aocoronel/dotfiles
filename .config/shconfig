@@ -2,8 +2,8 @@
 
 # === Env ===
 
-export PATH="$PATH:$HOME/.local/bin:$HOME/opt/bin"
-export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/lib:$HOME/opt/lib"
+export PATH="$PATH:$HOME/usr/bin"
+export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/lib:$HOME/usr/lib"
 
 export GPG_TTY=$(tty)
 
