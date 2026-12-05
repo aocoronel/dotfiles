@@ -1,5 +1,26 @@
 #!/usr/bin/env bash
 
+# === Env ===
+
+export PATH="$PATH:$HOME/.local/bin:$HOME/opt/bin"
+export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/lib:$HOME/opt/lib"
+
+export GPG_TTY=$(tty)
+
+# Emacs is better than vim/neovim. Period.
+export EDITOR="emacs -nw -Q"
+export VISUAL="emacs -nw -Q"
+
+export PAGER="less"
+
+export FZF_DEFAULT_OPTS=$FZF_DEFAULT_OPTS'
+  --color=fg:#d0d0d0,fg+:#d0d0d0,bg:#050505,bg+:#262626
+  --color=hl:#5f87af,hl+:#5fd7ff,info:#afaf87,marker:#87ff00
+  --color=prompt:#d7005f,spinner:#af5fff,pointer:#af5fff,header:#87afaf
+  --color=border:#262626,label:#aeaeae,query:#d9d9d9
+  --border="rounded" --border-label="" --preview-window="border-rounded" --prompt="> "
+  --marker=">" --pointer="◆" --separator="─" --scrollbar="│"'
+
 # === Command Replacement ===
 
 alias cp="rsync -azrPl --update"
@@ -21,25 +42,15 @@ alias rsync="rsync -azrPl"
 
 # simple way to check local devices
 alias nethunter='nmap -v -sn 192.168.0.1/24 | grep -v "host down"'
+
 # ssh over adb for termux
 alias sshadb="adb forward tcp:8022 tcp:8022; ssh localhost -p 8022"
-# sxhkd
-alias sxh='nvim $HOME/.config/sxhkd/sxhkdrc'
 
-alias v='nvim'
-alias t='tree'
+# Open all selected bookmarks in browser
 alias bb="bmark -r list | fzf -m | xargs -I {} xdg-open '{}'"
 
-alias e='emacsclient'
-alias d="emacsclient ."
-
-ec() {
-  emacsclient -c --eval "($@)"
-}
-
-lg() {
-	ec magit
-}
+alias e='emacsclient -c'   # scratch buffer
+alias d="emacsclient -c ." # dired
 
 # === Distros ===
 

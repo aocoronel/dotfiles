@@ -4,14 +4,13 @@ elegantvagrant/emacs/elegantvagrant-theme.el=$HOME/.emacs.d/
 elegantvagrant/rofi/=$HOME/.config
 elegantvagrant/ranger/colorschemes/=$HOME/.config
 
-.config/env
 .config/gdb
-.config/gitconfig
-.config/gpg-agent.conf=$HOME/.config/gnupg/
+.config/gitconfig=$HOME/.gitconfig
+.config/gpg-agent.conf=$HOME/.gnupg/
 .config/mpv
 .config/nvim
 .config/ranger
-.config/shalias
+.config/shconfig
 .config/sqlite3
 .config/wget
 .config/zathura

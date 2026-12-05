@@ -7,8 +7,7 @@ export PS1='\w \$ '
 # YYYY-MM-DD HH:MM:SS
 HISTTIMEFORMAT="%F %T "
 
-source "$HOME/.config/env"
-source "$HOME/.config/shalias"
+source "$HOME/.config/shconfig"
 
 if __tp_executable=$(command -v tp); then
   cd() {
