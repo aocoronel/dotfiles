@@ -1,0 +1,11 @@
+flag_generator
+flags.h
+dpacker
+make
+dpacker.c
+pkg/*/src
+pkg/*/pkg
+pkg/*/.*
+pkg/*/*.tar*
+pkg/*/*.rst*
+pkg/*/*.zip*

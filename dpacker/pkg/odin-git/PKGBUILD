@@ -1,0 +1,30 @@
+# Maintainer: Augusto Coronel <aocoronel@proton.me>
+
+pkgname=odin-git
+pkgver=dev_2026_09
+pkgrel=1
+pkgdesc='Data-oriented programming language'
+arch=(x86_64)
+url='https://odin-lang.org/'
+license=(BSD-3-Clause)
+depends=(clang llvm22-libs python)
+makedepends=(git llvm22 stb)
+checkdepends=(mbedtls)
+options=(staticlibs)
+source=("https://github.com/odin-lang/Odin/archive/refs/tags/${pkgver//_/-}.tar.gz")
+b2sums=('SKIP')
+
+build() {
+  cd "$srcdir/Odin-${pkgver//_/-}"
+  export CXX=clang++
+  export LLVM_CONFIG=/usr/lib/llvm21/bin/llvm-config
+  make release-native
+}
+
+package() {
+  cd "$srcdir/Odin-${pkgver//_/-}"
+  install -d "$pkgdir/usr/"{bin,lib/$pkgname}
+  cp odin "$pkgdir/usr/lib/$pkgname/odin"
+  cp -r base core shared vendor "$pkgdir/usr/lib/$pkgname/"
+  ln -s "/usr/lib/$pkgname/odin" "$pkgdir/usr/bin/odin"
+}
