@@ -1,18 +1,18 @@
+.local/bin/=$HOME/usr/
 elegantvagrant/dunst=$HOME/.config
-elegantvagrant/emacs/elegantvagrant-theme.el=$HOME/.emacs.d/
 elegantvagrant/rofi/=$HOME/.config
+elegantvagrant/emacs/elegantvagrant-theme.el=$HOME/.emacs.d/
 
+[$HOME]
 .config/gdb
-.config/gitconfig=$HOME/.gitconfig
-.config/gpg-agent.conf=$HOME/.gnupg/
 .config/shconfig
 .config/zathura
-
+.gitconfig
+.gnupg
 .bashrc
 .npmrc
 .xinitrc
 .Xresources
 .zshrc
-
+.emacs.d
 .local/applications/
-.local/bin/=$HOME/usr/
