@@ -13,7 +13,7 @@ dbus-update-activation-environment --all &
 # Blue Light Filter
 redshift -P -O 4000 &
 
-xrandr --output HDMI1 --mode 1920x1080 &
+xrandr --output HDMI-1 --mode 1920x1080
 
 # Increase input rate
 xset r rate 225 35 &
