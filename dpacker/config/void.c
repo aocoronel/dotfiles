@@ -27,23 +27,10 @@ This configuration has only been tested on Void Linux.
 
 // === LANGUAGES ===
 #define C
-// #define C3
-// #define D
-// #define ELIXIR
-// #define ERLANG
-// #define GO
-// #define HASKELL
-// #define JAVA
-// #define JS
-// #define KOTLIN
 #define LUA
-// #define OCAML
 #define ODIN
 #define PYTHON
-// #define RUBY
-// #define RUST
 #define SHELL
-// #define ZIG
 
 // END OF DEFINES
 
@@ -217,24 +204,11 @@ char *native[] = {
     "valgrind",
 
     // Languages
-    c        ("clang clang-tools-extra gcc gdb libtool make tcc"), // meson cmake ninja lldb
-    c3       ("c3c"),
-    d        ("dmd dfmt"),
-    elixir   ("elixir"),
-    erlang   ("erlang"),
-    go       ("go"),
-    haskell  ("ghc"),
-    java     ("openjdk"),
-    js       ("nodejs npm"),
-    kotlin   ("kotlin"),
+    c        ("clang clang-tools-extra gcc libtool make tcc"), // meson cmake ninja lldb
     lua      ("StyLua"),
-    ocaml    ("ocaml"),
     odin     ("clang22 llvm22 llvm22-devel"),
-    python   ("python imath pystring python3-BeautifulSoup4 python3-six"),
-    ruby     ("ruby"),
-    rust     ("rust rust-analyzer"),
+    python   ("python imath"),
     shell    ("shfmt"), // shellcheck
-    zig      ("zig zls"),
 #endif // PROGRAMMER_MODE
     NULL,
 };
@@ -246,12 +220,10 @@ char *void_packages[] = {
     "ttf-jetbrains-mono-nerd",
     "tinypass",
 
-    // "brave-origin",
     // odin("odin ols odinfmt"),
     // x11("zoomer"),
 
     // == void-packages
-    // nonfree("anydesk"),
     "opendoas",
     "st",
     NULL,
