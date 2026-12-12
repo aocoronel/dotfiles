@@ -20,9 +20,6 @@ xset r rate 225 35 &
 
 # sxhkd &
 
-# Set Wallpaper
-xwallpaper --maximize "~/.cache/wallpaper.jpg" &
-
 init_wallpaper &
 setup_bindings() {
   setxkbmap -layout us,br -option grp:switch,caps:hyper

@@ -181,9 +181,6 @@ char *native[] = {
         // Clipboard
         "xsel xclip",
 
-        // Wallpaper
-        "xwallpaper",
-
         // Picker
         "zenity",
 
