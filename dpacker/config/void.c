@@ -220,7 +220,7 @@ char *native[] = {
     "valgrind",
 
     // Languages
-    c        ("clang clang-tools-extra gcc gdb libtool make mold tcc"), // meson cmake ninja lldb
+    c        ("clang clang-tools-extra gcc gdb libtool make tcc"), // meson cmake ninja lldb
     c3       ("c3c"),
     d        ("dmd dfmt"),
     elixir   ("elixir"),
@@ -232,7 +232,7 @@ char *native[] = {
     kotlin   ("kotlin"),
     lua      ("StyLua"),
     ocaml    ("ocaml"),
-    odin     ("clang22 llvm22 llvm22-devel mold"),
+    odin     ("clang22 llvm22 llvm22-devel"),
     python   ("python imath pystring python3-BeautifulSoup4 python3-six"),
     ruby     ("ruby"),
     rust     ("rust rust-analyzer"),
@@ -247,7 +247,6 @@ char *native[] = {
 char *void_packages[] = {
     // == my ports
     "ttf-jetbrains-mono-nerd",
-    "gf2",
     "tinypass",
 
     // "brave-origin",
@@ -263,10 +262,10 @@ char *void_packages[] = {
 // clang-format on
 
 int main(int argc, char **argv) {
-    DPacker_Interface interface;
-    VOID_CONFIG.xbps_src_root = "/home/aoc/void-packages";
+	DPacker_Interface interface;
+	VOID_CONFIG.xbps_src_root = "/home/aoc/void-packages";
 
-    interface.init = dpacker_xbps_init;
-    interface.collect = dpacker_xbps_collect;
-    return dpacker(interface, native, void_packages, argc, argv);
+	interface.init = dpacker_xbps_init;
+	interface.collect = dpacker_xbps_collect;
+	return dpacker(interface, native, void_packages, argc, argv);
 }
