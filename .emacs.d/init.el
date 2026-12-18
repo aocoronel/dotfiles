@@ -135,7 +135,6 @@
  recentf-exclude nil
 
  ;; Spelling
- ispell-program-name "aspell"
  ispell-dictionary "en_US"
  flyspell-issue-message-flag nil
  flyspell-issue-welcome-flag nil
@@ -685,6 +684,13 @@ This command does the inverse of `fill-paragraph'."
      (list (point-min) (point-min))))
   (rgrep (buffer-substring-no-properties beg end) "*" (pwd)))
 
+(defun rc/wrap-selection-at-80 ()
+  (interactive)
+  (unless (use-region-p)
+    (user-error "No active selection"))
+  (let ((fill-column 80))
+    (fill-region (region-beginning) (region-end))))
+
 ;; === Packages ===
 
 (package-initialize)
@@ -724,6 +730,7 @@ This command does the inverse of `fill-paragraph'."
  'ledger-mode
  'move-text
  'multiple-cursors
+ 'zig-mode
  'orderless
  'rainbow-mode
  'reformatter
@@ -852,7 +859,7 @@ This command does the inverse of `fill-paragraph'."
   eglot-documentation-renderer 'markdown-ts-view-mode
   eglot-events-buffer-config '(:size 0 :format short)
   eglot-ignored-server-capabilities
-     '(:hoverProvider                    ;; Documentation on hover
+     '(;:hoverProvider                    ;; Documentation on hover
        ;:completionProvider              ;; Code completion
        ;:signatureHelpProvider           ;; Function signature help
        ;:definitionProvider              ;; Go to definition
@@ -1009,6 +1016,7 @@ This command does the inverse of `fill-paragraph'."
  '("M-J"                 . windmove-down)
  '("C-M-<right>"         . narrow-to-defun)
  '("C-M-<left>"          . widen)
+ '("C-x f"               . rc/wrap-selection-at-80)
   ;; Undo
  '("C-/"                 . undo-fu-only-undo)
  '("C-S-/"               . undo-fu-only-redo)
