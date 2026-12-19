@@ -859,7 +859,7 @@ This command does the inverse of `fill-paragraph'."
   eglot-documentation-renderer 'markdown-ts-view-mode
   eglot-events-buffer-config '(:size 0 :format short)
   eglot-ignored-server-capabilities
-     '(;:hoverProvider                    ;; Documentation on hover
+     '(;:hoverProvider                   ;; Documentation on hover
        ;:completionProvider              ;; Code completion
        ;:signatureHelpProvider           ;; Function signature help
        ;:definitionProvider              ;; Go to definition
@@ -870,21 +870,21 @@ This command does the inverse of `fill-paragraph'."
        :documentHighlightProvider        ;; Highlight symbols automatically
        ;:documentSymbolProvider          ;; List symbols in buffer
        ;:workspaceSymbolProvider         ;; List symbols in workspace
-       ;:codeActionProvider              ;; Execute code actions
-       ;:codeLensProvider                ;; Code lens
+       :codeActionProvider               ;; Execute code actions
+       :codeLensProvider                 ;; Code lens
        :documentFormattingProvider       ;; Format buffer
        :documentRangeFormattingProvider  ;; Format portion of buffer
        :documentOnTypeFormattingProvider ;; On-type formatting
        ;:renameProvider                  ;; Rename symbol
-       ;:documentLinkProvider            ;; Highlight links in document
+       :documentLinkProvider             ;; Highlight links in document
        :colorProvider                    ;; Decorate color references
-       ;:foldingRangeProvider            ;; Fold regions of buffer
+       :foldingRangeProvider             ;; Fold regions of buffer
        :executeCommandProvider           ;; Execute custom commands
        :inlayHintProvider                ;; Inlay hints
-       ;:semanticTokensProvider          ;; Semantic tokens
+       :semanticTokensProvider           ;; Semantic tokens
        :typeHierarchyProvider            ;; Type hierarchies
        :callHierarchyProvider            ;; Call hierarchies
-       :diagnosticProvider               ;; On-demand \"pull\" diagnostics
+       :diagnosticProvider               ;; On-demand pull diagnostics
        )))
 
 (use-package mu4e
